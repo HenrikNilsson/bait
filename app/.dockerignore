@@ -1,0 +1,17 @@
+node_modules
+.git
+.gitignore
+.env
+.env.*
+*.log
+README.md
+CONTRIBUTING.md
+.editorconfig
+docker-compose.yml
+coverage/
+.nyc_output/
+dist/
+build/
+.DS_Store
+.vscode/
+.idea/

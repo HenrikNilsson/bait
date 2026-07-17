@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BAIT</title>
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <div class="container">
+    <div class="card fade-in">
+      <div class="hero">
+        <h1>BAIT</h1>
+        <p>Test authentication flows for AI-assisted auth extraction</p>
+      </div>
+
+      <div class="section-title">Simple Direct Form</div>
+      <ul class="flow-list">
+        <li><a href="/routes/basic.html">Basic</a><span class="description"> - Standard username/password form with cookie auth</span></li>
+        <li><a href="/routes/ajax.html">Ajax</a><span class="description"> - AJAX submission with localStorage token</span></li>
+        <li><a href="/routes/csrf.html">CSRF</a><span class="description"> - Login requiring CSRF token in request header</span></li>
+        <li><a href="/routes/sessionStorage.html">Session Storage</a><span class="description"> - Token stored in sessionStorage instead of cookies</span></li>
+        <li><a href="/simple-form">Simple Form</a><span class="description"> - Server-rendered form, no CSRF protection</span></li>
+        <li><a href="/complex-form">Complex Form</a><span class="description"> - Form with dropdown and required checkbox</span></li>
+      </ul>
+
+      <div class="section-title">Modified DOM / Anti-Automation</div>
+      <ul class="flow-list">
+        <li><a href="/routes/dynamic.html">Dynamic</a><span class="description"> - Form created after page load with delay</span></li>
+        <li><a href="/routes/twoStep.html">Two Step</a><span class="description"> - Multi-step form (username then password)</span></li>
+        <li><a href="/routes/modal.html">Modal</a><span class="description"> - Login form inside a modal overlay</span></li>
+        <li><a href="/routes/shadow.html">Shadow DOM</a><span class="description"> - Form inside Shadow DOM (isolated from main DOM)</span></li>
+        <li><a href="/routes/honeypot.html">Honeypot</a><span class="description"> - Hidden bot-detection field in the form</span></li>
+        <li><a href="/routes/randomNames.html">Random Names</a><span class="description"> - Input field names randomized each load</span></li>
+      </ul>
+
+      <div class="section-title">Indirect / Cross-Context Auth</div>
+      <ul class="flow-list">
+        <li><a href="/routes/iframe.html">Iframe</a><span class="description"> - Login form in nested iframe document</span></li>
+        <li><a href="/routes/embeddedLogin.html">Embedded Login</a><span class="description"> - Login that redirects the parent window</span></li>
+        <li><a href="/routes/redirectChain.html">Redirect Chain</a><span class="description"> - Multi-page redirect flow before login</span></li>
+        <li><a href="/new-window">New Window</a><span class="description"> - Login opens in a popup window</span></li>
+      </ul>
+
+      <div class="section-title">Non-Password Auth</div>
+      <ul class="flow-list">
+        <li><a href="/routes/email.html">Email</a><span class="description"> - Code-based verification (code: 123456)</span></li>
+        <li><a href="/http-auth">HTTP Basic</a><span class="description"> - Authorization header with Basic scheme</span></li>
+        <li><a href="/jwt">JWT</a><span class="description"> - Stateless JSON Web Token auth</span></li>
+        <li><a href="/apikey">API Key</a><span class="description"> - Header-based API key authentication</span></li>
+        <li><a href="/magiclink">Magic Link</a><span class="description"> - Passwordless email link verification</span></li>
+      </ul>
+
+      <div class="section-title">Server-Side Challenges</div>
+      <ul class="flow-list">
+        <li><a href="/delay">Delayed Login</a><span class="description"> - Random 0-5s response delay</span></li>
+        <li><a href="/ocr">OCR Challenge</a><span class="description"> - Captcha image must be read and submitted</span></li>
+        <li><a href="/security-question">Security Question</a><span class="description"> - Two-step with random dynamic question</span></li>
+        <li><a href="/interactive">Interactive Auth</a><span class="description"> - Mock CAPTCHA/MFA challenge</span></li>
+      </ul>
+
+      <p style="margin-top:20px;text-align:center;"><a href="/api-endpoints">View API Endpoints →</a></p>
+    </div>
+  </div>
+</body>
+</html>

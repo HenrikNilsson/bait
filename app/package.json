@@ -1,0 +1,25 @@
+{
+  "name": "bait",
+  "version": "1.0.0",
+  "description": "Browser Authentication Integration Testing — AI-assisted auth extraction benchmark",
+  "type": "module",
+  "engines": {
+    "node": ">=22.22.1"
+  },
+  "scripts": {
+    "start": "node src/server.js",
+    "test": "bash test/test-api.sh && bash test/test-flows.sh",
+    "test:api": "bash test/test-api.sh",
+    "test:flows": "bash test/test-flows.sh"
+  },
+  "dependencies": {
+    "cookie-parser": "1.4.7",
+    "cors": "2.8.6",
+    "dotenv": "17.4.2",
+    "express": "4.22.2",
+    "express-rate-limit": "8.6.0",
+    "helmet": "8.3.0",
+    "jsonwebtoken": "9.0.3",
+    "morgan": "1.11.0"
+  }
+}
